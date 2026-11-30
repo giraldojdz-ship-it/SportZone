@@ -1,0 +1,39 @@
+/* Identidad visual de SportZone */
+/* creacion de variables de color globales */
+:root {
+    --sz-azul: #0b2a4a; /* color principal */
+    --sz-naranja: #ff6b00; /* color de llamadas a la accion */
+}
+/* hace que el desplazamiento sea suave */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* evita que el navbar tape los titulos */
+}
+/* !important <- fuerza que la clase gane sobre todas */
+body {
+    /* colores propios, para usarlos como clases */
+    .bg-sz {background-color: var(--sz-azul) !important; }
+    .text-sz {color: var(--sz-azul) !important; }
+}
+/* Boton de llamada a la accion (naranga) con variables de Bootstrap */
+.btn-cta {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--sz-naranga);
+  --bs-btn-border-color: var(--sz-naranga);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #e55f00;
+  --bs-btn-hover-border-color: #e55f00;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #cc5400;
+  -bs-btn-active-border-color: #cc5400;
+}
+/* Fondo de la portada */
+/* fondo con degradado lineal (combian la variable --sz-azul conun azul un poco mas claro(#14508f)) */
+.hero-sz {
+    background: linear-gradient(135deg, var(--sz-azul), #14508f);
+}
+/* Imagenes de productos: mismo alto y sin deformarse */
+.producto-img {
+    height: 200px;
+    object-fit: cover; /* la imagen llena por completo el espaciado asignado manteniendo su proporcion original */
+}

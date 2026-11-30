@@ -1,0 +1,1036 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportZone | Tienda deportiva</title>
+    <meta name="description" content="Ropa, calzado y accesorios deportivos de SportZone.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!--  RF - 01 BARRA DE NAVEGACION  -->
+    <nav class="navbar navbar-expand-lg bg-sz sticky-top" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold " href="#inicio">
+                <i class="bi bi-lightning-charge-fill text-warning"></i> SportZone
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu de navegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#inicio"><i
+                                class="bi bi-house-door me-1"></i>Inicio</a>
+                    </li>
+                    <li class="nav-item"> <a class="nav-link" href="#productos"><i
+                                class="bi bi-box-seam me-1"></i>Productos</a></li>
+                    <li class="nav-item"> <a class="nav-link" href="#categorias"><i
+                                class="bi bi-grid me-1"></i>Categorias</a></li>
+                    <li class="nav-item"> <a class="nav-link" href="#promociones"><i
+                                class="bi bi-percent me-1"></i>Promociones</a></li>
+                    <li class="nav-item"> <a class="nav-link" href="#contacto"><i
+                                class="bi bi-bag-check"></i>Productos</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-cta  position-relative" href="#carrito">
+                            <i class="bi bi-cart3"></i>Carrito <!-- (bi) utiliza lo suconos de boostraps icon -->
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                0<span class="visually-hidden">Productos en el carrito</span>
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- RF-2 HERO SECCION -->
+    <section id="inicio" class="hero-sz text-white py-5"> <!-- padding y en el nivel 5 -->
+        <div class="container py-lg-4"> <!-- agrega relleno en todos los tamano de tampallas grandes -->
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-lg-6">
+                    <span class="badge text-bg-warning mb-3">Nueva temporada</span>
+                    <h1 class="display-4 fw-bold">Equipate para superar tus metas</h1>
+                    <p class="lead">
+                        Ropa, calzado y accesorios deportivos con hasta 30% de descuento
+                        en productos seleccionados.
+                    </p>
+                    <p class="fw-semibold">!Aprovecha ahora y estrena tu equipo</p>
+                    <div class="d-grid gap-2 d-sm-flex">
+                        <a href="#productos" class="btn btn-cta btn-lg">Ver productos</a>
+                        <a href="#promociones" class="btn btn-outline-light btn-lg">
+                            Conocer promociones
+                        </a>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div id="heroCarousel" class="carousel slide rounded-4 overflow-hidden shadow"
+                        data-bs-ride="carousel" data-bs-inverval="3500">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+                                aria-current="true" aria-label="Imagen 1"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                                aria-current="true" aria-label="Imagen 1"></button>
+                        </div>
+                        <!-- Imagenes del carrusel -->
+                         <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="./imagenes.img/ropa-deportiva.jpg" class="d-block w-100 hero-slide-img"  alt="Deportista con Ropa y calzado de SportZone">
+                            </div>
+                            <div class="carousel-item active">
+                                <img src="./imagenes.img/full-shot-people-running-together-outdoors.jpg" class="d-block w-100 hero-slide-img"  alt="Deportista con Ropa y calzado de SportZone">
+                            </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- RF-03: CATEGORIAS -->
+    <section id="categorias" class="py-5 bg-body-tertiary">
+        <!-- agrega relleno vertical arriba y abajo y intenta implementar un fondo sutil boostraps -->
+        <div class="container">
+            <h2 class="text-center fw-bold mb-2">Comprar por categoria</h2>
+            <p class="text-center text-muted mb-5">Encuentra lo que necesitas para tu deporte.</p>
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 text-center shadow-sm border-0">
+                        <div class="card-body p-4">
+                            <img src="./imagenes.img/calzado.jpg" class="rounded-circle mb-3" width="120" height="120"
+                                alt="Categoria calzado">
+                            <h3 class="h5 fw-bold">Calzado</h3>
+                            <p class="text-muted"></p>
+                            Zapatillas y tenis para correr, entrenar y el dia a dia
+                            <a href="#productos" class="btn btn-outline-dark">
+                                ver productos de calzado
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 text-center shadow-sm border-0">
+                        <div class="card-body p-4">
+                            <img src="./imagenes.img/camisa.jpg" class="rounded-circle mb-3" width="120" height="120"
+                                alt="Categoria camisetas">
+                            <h3 class="h5 fw-bold">Camisetas</h3>
+                            <p class="text-muted"></p>
+                            Camisas con un textura exelente para evolucion
+                            <a href="#productos" class="btn btn-outline-dark">
+                                ver productos de Camisetas
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 text-center shadow-sm border-0">
+                        <div class="card-body p-4">
+                            <img src="./imagenes.img/pantalon.avif" class="rounded-circle mb-3" width="120" height="120"
+                                alt="Categoria pantalones">
+                            <h3 class="h5 fw-bold">Pantalones</h3>
+                            <p class="text-muted"></p>
+                            Pantalones comodos para ti
+                            <a href="#productos" class="btn btn-outline-dark">
+                                ver productos de pantalones
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 text-center shadow-sm border-0">
+                        <div class="card-body p-4">
+                            <img src="./imagenes.img/straps.webp" class="rounded-circle mb-3" width="120" height="120"
+                                alt="Categoria accesorios">
+                            <h3 class="h5 fw-bold">Accesorios</h3>
+                            <p class="text-muted"></p>
+                            Straps, cinturones de avion, cinturon sentadilla
+                            <a href="#productos" class="btn btn-outline-dark">
+                                ver productos de accesorios
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 text-center shadow-sm border-0">
+                        <div class="card-body p-4">
+                            <img src="./imagenes.img/mancuernas.webp" class="rounded-circle mb-3" width="120"
+                                height="120" alt="Categoria equipamiento">
+                            <h3 class="h5 fw-bold">Equipamiento</h3>
+                            <p class="text-muted"></p>
+                            Set de mancuertas, poleas y mas
+                            <a href="#productos" class="btn btn-outline-dark">
+                                ver productos de equipamiento
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 text-center shadow-sm border-0">
+                        <div class="card-body p-4">
+                            <img src="./imagenes.img/ofertas.webp" class="rounded-circle mb-3" width="120" height="120"
+                                alt="Categoria ofertas">
+                            <h3 class="h5 fw-bold">Ofertas</h3>
+                            <p class="text-muted"></p>
+                            Precios imperdibles en descuento por poco tiempo
+                            <a href="#productos" class="btn btn-outline-dark">
+                                ver productos en ofertas
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--  RF-04/05/06: PRODUCTOS DESTACADOS -->
+    <section id="productos" class="py-5 h-100">
+        <div class="container">
+            <h2 class="text-centen fw-bold mb-5">Productos destacados</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="./imagenes.img/calzado.jpg" class="card-img-top producto-img"
+                            alt="Zapatillas Runner Pro">
+                        <div class="card-body">
+                            <span class="badge text-bg-success mb-2">NUEVO</span>
+                            <h3 class="h6 card-title fw-bold">Zapatillas Runner Pro</h3>
+                            <p class="small text-muted mb-1">Categoria Calzado</p>
+                            <p class="card-text small">Ligeras y con amortiguacion para correr.</p>
+                            <p class="h5 fw-bold text-sz mb-0">$289.900</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto1"> <!-- utilizo modal de javaScrips -->
+                                    Ver detalles <span class="visually-hidden">de Zapatillas Runner Pro</span>
+                                </button>
+                                <button type="button" class="btn btn-cta">Anadir al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="./imagenes.img/camisa.jpg" class="card-img-top producto-img" alt="Camisa Dry Fit">
+                        <div class="card-body">
+                            <span class="badge text-bg-primary mb-2">DESTACADO</span>
+                            <h3 class="h6 card-title fw-bold">Camisa Dry Fit</h3>
+                            <p class="small text-muted mb-1">Categoria: Camisetas</p>
+                            <p class="card-text small">Tela transpirable de secado rapido</p>
+                            <p class="h5 fw-bold text-sz mb-0">$79.000</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto2">
+                                    Ver detalles <span class="visually-hidden">de Camiseta Dry Fit</span>
+                                </button>
+                                <button type="button" class="btn btn-cta">Anadir al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="./imagenes.img/pantalon.webp" class="card-img-top producto-img" alt="Camisa Dry Fit">
+                        <div class="card-body">
+                            <span class="badge text-bg-danger mb-2">OFERTA</span>
+                            <h3 class="h6 card-title fw-bold">Pantalon Traning</h3>
+                            <p class="small text-muted mb-1">Categoria: Pantalones</p>
+                            <p class="card-text small">Comodo y flexible para entrenar </p>
+                            <p class="h5 fw-bold text-sz mb-0">$69.000</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto3">
+                                    Ver detalles <span class="visually-hidden">de Pantalon Traning</span>
+                                </button>
+                                <button type="button" class="btn btn-cta">Anadir al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="./imagenes.img/balon.png" class="card-img-top producto-img" alt="Camisa Dry Fit">
+                        <div class="card-body">
+                            <span class="badge text-bg-warning mb-2">POCAS UNIDADES</span>
+                            <h3 class="h6 card-title fw-bold">Balon Pro Match</h3>
+                            <p class="small text-muted mb-1">Equipamiento: </p>
+                            <p class="card-text small">Balon de futbol tamano 5</p>
+                            <p class="h5 fw-bold text-sz mb-0">$199.000</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto4">
+                                    Ver detalles <span class="visually-hidden">de Balon Pro Match</span>
+                                </button>
+                                <button type="button" class="btn btn-cta">Anadir al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="./imagenes.img/gorra.webp" class="card-img-top producto-img" alt="Camisa Dry Fit">
+                        <div class="card-body">
+                            <span class="badge text-bg-success mb-2">NUEVO</span>
+                            <h3 class="h6 card-title fw-bold">Gorra Sport</h3>
+                            <p class="small text-muted mb-1">Categoria: Accesorios</p>
+                            <p class="card-text small">Proteccion solar y ajustable</p>
+                            <p class="h5 fw-bold text-sz mb-0">$39.000</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto5">
+                                    Ver detalles <span class="visually-hidden">de Gorra Sport</span>
+                                </button>
+                                <button type="button" class="btn btn-cta">Anadir al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="./imagenes.img/teniss.jpg" class="card-img-top producto-img" alt="Camisa Dry Fit">
+                        <div class="card-body">
+                            <span class="badge text-bg-danger mb-2">OFERTA</span>
+                            <h3 class="h6 card-title fw-bold">Tenis Urban Street</h3>
+                            <p class="small text-muted mb-1">Categoria: Calzado</p>
+                            <p class="card-text small">Estilo urbano y suela flexible</p>
+                            <p class="h5 fw-bold text-sz mb-0">$249.000</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto6">
+                                    Ver detalles <span class="visually-hidden">de Tenis Urban Street</span>
+                                </button>
+                                <button type="button" class="btn btn-cta">Anadir al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="./imagenes.img/mochila.jpg" class="card-img-top producto-img" alt="Camisa Dry Fit">
+                        <div class="card-body">
+                            <span class="badge text-bg-primary mb-2">DESTACADO</span>
+                            <h3 class="h6 card-title fw-bold">Mochila Gym 30L</h3>
+                            <p class="small text-muted mb-1">Categoria: Accesorios</p>
+                            <p class="card-text small">Espacio para ropa y zapatos</p>
+                            <p class="h5 fw-bold text-sz mb-0">$99.000</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto7">
+                                    Ver detalles <span class="visually-hidden">de Mochila Gym 30L</span>
+                                </button>
+                                <button type="button" class="btn btn-cta">Anadir al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="./imagenes.img/cuerda.webp" class="card-img-top producto-img" alt="Camisa Dry Fit">
+                        <div class="card-body">
+                            <span class="badge text-bg-warning mb-2">POCAS UNIDADES</span>
+                            <h3 class="h6 card-title fw-bold">Cuerda para saltar</h3>
+                            <p class="small text-muted mb-1">Categoria: Equipamiento</p>
+                            <p class="card-text small">Ajustable, ideal para cardio</p>
+                            <p class="h5 fw-bold text-sz mb-0">$24.900</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal"
+                                    data-bs-target="#modalProducto8">
+                                    Ver detalles <span class="visually-hidden">de Cuerda para saltar</span>
+                                </button>
+                                <button type="button" class="btn btn-cta">Anadir al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- RF: 7 PRODUCTOS EN PROMOCION -->
+    <section id="promociones" class="py-5 bg-body-tertiary">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Productos en promocion</h2>
+            <div class="card shadow border-0 overflow-hidden">
+                <div class="row g-0 align-items-center">
+                    <div class="col-12 col-md-5">
+                        <img src="./imagenes.img/calzado.jpg" class="img-fluid w-100"
+                            alt="Zapatillas Runner Pro edicion limitada">
+                    </div>
+                    <div class="col-12 col-md-7">
+                        <div class="card-body p-4 p-lg-5">
+                            <span class="badge text-bg-danger mb-3">-30% DE DESCUENTO</span>
+                            <h3 class="fw-bold">Zapatillas Runner Pro Edicion Limitada</h3>
+                            <p class="text-muted">
+                                Amortiguacion avanzada y suela de alto agarre, en una ediccion limitada para tus
+                                entrenamientos mas exigentes
+                            </p>
+                            <p class="mb-1">
+                                Precio habitual:
+                                <del class="text-muted">$349.900</del>
+                            </p>
+                            <p class="display-6 fw-bold text-sz mb-1">$244.930</p>
+                            <p class="text-success fw-semibold">Ahorras $104.970 (30%)</p>
+                            <a href="#contacto" class="btn btn-cta btn-lg"> <!-- llamada a la accion -->
+                                Aprovechar promocion
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- RF: BENEFICIOS -->
+    <section id="beneficios" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">¿Por qué comprar en SportZone?</h2>
+            <div class="row g-4 text-center">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <i class="bi bi-truck fs-1 text-sz" arial-hidden="true"></i>
+                    <h3 class="h5 fw-bold mt-2">Envios</h3>
+                    <p class="text-muted">
+                        Entregamos en todo el pais en 2 a 5 dias habiles
+                    </p>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <i class="bi bi-shield-check fs-1 text-sz" arial-hidden="true"></i>
+                    <h3 class="h5 fw-bold mt-2">Compra segura</h3>
+                    <p class="text-muted">
+                        Tus datos estan protegidos y puesdes pagar con
+                        medios seguros
+                    </p>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <i class="bi bi-headset fs-1 text-sz" arial-hidden="true"></i>
+                    <h3 class="h5 fw-bold mt-2">Atencion al cliente</h3>
+                    <p class="text-muted">
+                        Te atendemos por teléfono, correo y WhatsApp de lunes a sábado.
+                    </p>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <i class="bi bi-arrow-repeat fs-1 text-sz" arial-hidden="true"></i>
+                    <h3 class="h5 fw-bold mt-2">Cambios</h3>
+                    <p class="text-muted">
+                        Puedes cambiar tu producto dentro de los 30 días siguientes a la
+                        compra.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- RF: 10 7 RF-11 Formulacio de solicitud de informacion -->
+    <section id="contacto" class="py-5 bg-body-tertiary">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-2">Solicita informacion</h2>
+            <p class="text-center text-muted mb-5">
+                Cuentanos que producto te intereza y te contactaremos
+            </p>
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-8">
+                    <form id="formInfo" class="needs-validation" novalidate>
+                        <div id="mensajeExito" class="alert alert-success d-none" role="alert">
+                            ¡Gracias! Recibimos tu solicitud y te contactaremos pronto.
+                        </div>
+                        <fieldset class="mb-4">
+                            <legend class="h5">Datos personales</legend>
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <label for="nombre" class="form-label">Nombre completo</label>
+                                    <input type="text" class="form-control" id="nombre" autocomplete="name" required>
+                                    <div class="invalid-feedback">Escribe tu nombre completo.</div>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label for="correo" class="form-label">Correo electronico</label>
+                                    <input type="email" class="form-control" id="correo" autocomplete="email" required>
+                                    <div class="invalid-feedback">Escribe un correo valido.</div>
+                                </div>
+                                <div class="col-12"></div>
+                            </div>`
+                            <div class="col-12 col-md-6">
+                                <label for="telefono" class="form-label">Telefono</label>
+                                <input type="tel" class="form-control" id="telefono" pattern="[0-9] {10}"
+                                    autocomplete="tel" required>
+                                <div class="invalid-feedback">Escribe un telefono de 10 digitos.</div>
+                            </div>
+                </div>
+                </fieldset>
+                <fieldset class="mb-4">
+                    <legend class="h5">Informaciond de la solicitud</legend>
+                    <div class="row g-3">
+                        <div class=" col-12 col-md-6">
+                            <label for="producto" class="form-label">Producto de interes</label>
+                            <select class="form select" id="producto" required>
+                                <option value="" selected disabled>Seleccione un producto</option>
+                                <option>Zapatillas Runner Pro</option>
+                                <option>Camisa Dry Fit</option>
+                                <option>Pantalon Traning</option>
+                                <option>Balon Pro Match</option>
+                                <option>Gorra Sport</option>
+                                <option>Tenis Urban Street</option>
+                                <option>Mochila Gym 30L</option>
+                                <option>Cuerda para saltar</option>
+                            </select>
+                            <div class="invalid-feedback">Seleccione un producto</div>
+                        </div>
+                        <div class="col-12 col-md-3">
+                            <label for="categoria" class="form-label">Categoria</label>
+                            <select class="form-select" id="categoria">
+                                <option>Calzado</option>
+                                <option>Camisetas</option>
+                                <option>Pantalones</option>
+                                <option>Accesorios</option>
+                                <option>Equipamiento</option>
+                                <option>Ofertas</option>
+                            </select>
+                        </div>
+                        <div class="col-12 col-md-3">
+                            <label for="talla" class="form-label">Talla</label>
+                            <select class="form-select" id="talla">
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                                <option>5</option>
+                                <option>38</option>
+                                <option>39</option>
+                                <option>40</option>
+                                <option>41</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+                            <div class="invalid-feedback">Escribe tu mensaje</div>
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset class="mb-4">
+                    <legend class="h5">Preferencias de contacto</legend>
+                    <p class="mb-2">Como prefieres que te contactemos</p>
+                    <div class="form-check  form-check-inline">
+                        <input type="form-check-input" type="radio" name="medio" id="medioCorreo" required>
+                        <label class="form-check-label" for="medioCorreo">CorreoElectronico</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input type="form-check-input" type="radio" name="medio" id="medioTelefono">
+                        <label class="form-check-label" for="medioTelefono">Telefono</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input type="form-check-input" type="radio" name="medio" id="medioWhatsapp" required>
+                        <label class="form-check-label" for="medioWhatsapp">Whatsapp</label>
+                        <div class="invalid-feedback">Elige un medio de contacto.</div>
+                    </div>
+                    <div class="form-check mt-3">
+                        <input class="form-check-input" type="checkbox" id="terminos" required>
+                        <label class="form-check-label" for="terminos">
+                            Acepto el tratamiento de mi informacion personal.
+                        </label>
+                        <div class="invalid-feedback">Debes aceptar para continuar</div>
+                    </div>
+                </fieldset>
+                <button type="submit" class="btn btn-cta btn-lg w-100">
+                    Enviar solicitud
+                </button>
+                </form>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!--  RF: 12: PREGUNTAS FRECUENTES -->
+    <section id="fap" class="py-5">
+        <div class="container">
+            <h2 text-center fw-bold mb-5>Preguntas frecuentes</h2>
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-8">
+                    <div class="accordion" id="accordionFaq">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faql" aria-expanded="true" aria-controls="faq1">Que medios de pago
+                                    estan disponibles
+                                </button>
+                            </h3>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                                <div class="accordion-body">
+                                    Aceptamos tarjetas debito y credito, transferencias y pago contra entrega
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faql" aria-expanded="true" aria-controls="faq2">Como puedo conocer
+                                    mi talla
+                                </button>
+                            </h3>
+                            <div id="faq2" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                                <div class="accordion-body">
+                                    Mide tu pie o tu contorno de pecho y compáralo con la guía de tallas de cada
+                                    producto
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faql" aria-expanded="true" aria-controls="faq3">Realizan envios
+                                </button>
+                            </h3>
+                            <div id="faq3" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                                <div class="accordion-body">
+                                    Sí, enviamos a todo el país. La entrega tarda entre 2 y 5 días hábiles.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq4" aria-expanded="true" aria-controls="faq1"> Puedo cambiar un
+                                    producto
+                                </button>
+                            </h3>
+                            <div id="faq4" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                                <div class="accordion-body">
+                                    Sí, dentro de los 30 días siguientes, con el producto sin uso y su empaque.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faql" aria-expanded="true" aria-controls="faq1">Como puedo
+                                    comunicarme con la tienda </button>
+                            </h3>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                                <div class="accordion-body">
+                                    Por teléfono, correo, WhatsApp o con el formulario de esta página.
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faql" aria-expanded="true" aria-controls="faq1">Que medios de pago
+                                    estan disponibles
+                                </button>
+                            </h3>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                                <div class="accordion-body">
+                                    Aceptamos tarjetas debito y credito, transferencias y pago contra entrega
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faql" aria-expanded="true" aria-controls="faq1">Que medios de pago
+                                    estan disponibles
+                                </button>
+                            </h3>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                                <div class="accordion-body">
+                                    Aceptamos tarjetas debito y credito, transferencias y pago contra entrega
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- RF-08 Modal de producto 1 (va afuera del main, antes de los scripts) -->
+    <div class="modal fade" id="modalProducto1" tabindex="-1" aria-labelledby="tituloModal1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloModal1">Zapatillas Runner Pro</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <img src="./imagenes.img/calzado.jpg" class="img-fluid rounded" alt="Zapatillas Runner Pro">
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <p> Zapatillas de running con suela de espuma ligera y malla transpirable.Ideal para
+                                entrenar a diario</p>
+                            <p class="h4 fw-bold text-sz">$289.900</p>
+                            <h3 class="h6 mt-3">Tallas disponibles</h3>
+                            <div class="badge text-bg-light border">38</div>
+                            <div class="badge text-bg-light border">39</div>
+                            <div class="badge text-bg-light border">40</div>
+                            <div class="badge text-bg-light border">41</div>
+                        </div>
+                        <h3 class="h6 mt-3">Colores disponibles</h3>
+                        <div class="d-flex-wrap gap-2">
+                            <span class="badge text-bg-primary">Azul</span>
+                            <span class="badge text-bg-dark">Negro</span>
+                            <span class="badge text-bg-light border">Blanco</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light border">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="button" class="btn  btn-cta">Anadir al carrito</button>
+        </div>
+    </div>
+    <!-- MODAL 2 -->
+    <div class="modal fade" id="modalProducto2" tabindex="-1" aria-labelledby="tituloModal2" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloModal2">Camisa Dry Fit</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <img src="./imagenes.img/camisa.jpg" class="img-fluid rounded" alt="Camisa Dry Fit">
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <p> Tela técnica que elimina la humedad,
+                                con costuras planas.</p>
+                            <p class="h4 fw-bold text-sz">79.900</p>
+                            <h3 class="h6 mt-3">Tallas disponibles</h3>
+                            <div class="badge text-bg-light border">S</div>
+                            <div class="badge text-bg-light border">M</div>
+                            <div class="badge text-bg-light border">L</div>
+                            <div class="badge text-bg-light border">XL</div>
+                        </div>
+                        <h3 class="h6 mt-3">Colores disponibles</h3>
+                        <div class="d-flex-wrap gap-2">
+                            <span class="badge text-bg-light border">Blanco</span>
+                            <span class="badge text-bg-dark">Negro</span>
+                            <span class="badge text-bg-danger">Rojo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light border">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="button" class="btn  btn-cta">Anadir al carrito</button>
+        </div>
+    </div>
+    <!-- MODAL 3 -->
+    <div class="modal fade" id="modalProducto3" tabindex="-1" aria-labelledby="tituloModal3" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloModal3">Pantaloneta Training</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <img src="./imagenes.img/pantalon.webp" class="img-fluid rounded"
+                                alt="Pantaloneta Training">
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <p> Liviana, con cintura elástica y
+                                bolsillos laterales.
+                            </p>
+                            <p class="h4 fw-bold text-sz">$69.900</p>
+                            <h3 class="h6 mt-3">Tallas disponibles</h3>
+                            <div class="badge text-bg-light border">S</div>
+                            <div class="badge text-bg-light border">M</div>
+                            <div class="badge text-bg-light border">L</div>
+                            <div class="badge text-bg-light border">XL</div>
+                        </div>
+                        <h3 class="h6 mt-3">Colores disponibles</h3>
+                        <div class="d-flex-wrap gap-2">
+                            <span class="badge text-bg-dark">Negro</span>
+                            <span class="badge text-bg-secondary">Gris</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light border">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="button" class="btn  btn-cta">Anadir al carrito</button>
+        </div>
+    </div>
+    <!-- MODAL 4 -->
+    <div class="modal fade" id="modalProducto4" tabindex="-1" aria-labelledby="tituloModal4" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloModal4">Balón Pro Match</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <img src="./imagenes.img/balon.png" class="img-fluid rounded" alt="Balón Pro Match">
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <p> Fútbol tamaño 5, costuras reforzadas,
+                                resistente al agua.</p>
+                            <p class="h4 fw-bold text-sz">$119.900</p>
+                            <h3 class="h6 mt-3">Talla</h3>
+                            <div class="badge text-bg-light border">5</div>
+                        </div>
+                        <h3 class="h6 mt-3">Colores disponibles</h3>
+                        <div class="d-flex-wrap gap-2">
+                            <span class="badge text-bg-light border">Blanco</span>
+                            <span class="badge text-bg-dark">Negro</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light border">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="button" class="btn  btn-cta">Anadir al carrito</button>
+        </div>
+    </div>
+    <!-- MODAL 5 -->
+    <div class="modal fade" id="modalProducto5" tabindex="-1" aria-labelledby="tituloModal5" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloModal5">Gorra Sport</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <img src="./imagenes.img/gorra.webp" class="img-fluid rounded" alt="Gorra Sport">
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <p> Ajustable, visera curva y banda que absorbe
+                                el sudor.</p>
+                            <p class="h4 fw-bold text-sz">$39.900</p>
+                            <h3 class="h6 mt-3">Tallas disponibles</h3>
+                            <div class="badge text-bg-light border">Talla unica</div>
+                        </div>
+                        <h3 class="h6 mt-3">Colores disponibles</h3>
+                        <div class="d-flex-wrap gap-2">
+                            <span class="badge text-bg-dark">Negro</span>
+                            <span class="badge text-bg-primary">Azul</span>
+                            <span class="badge text-bg-info">Celeste</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light border">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="button" class="btn  btn-cta">Anadir al carrito</button>
+        </div>
+    </div>
+    <!-- MODAL 6 -->
+    <div class="modal fade" id="modalProducto6" tabindex="-1" aria-labelledby="tituloModal6" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloModal6">Tenis Urban Street</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <img src="./imagenes.img/teniss.jpg" class="img-fluid rounded" alt="Tenis Urban Street">
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <p> Estilo urbano, suela flexible y plantilla
+                                acolchada.
+                            </p>
+                            <p class="h4 fw-bold text-sz">$249.900</p>
+                            <h3 class="h6 mt-3">Tallas disponibles</h3>
+                            <div class="badge text-bg-light border">38</div>
+                            <div class="badge text-bg-light border">39</div>
+                            <div class="badge text-bg-light border">40</div>
+                            <div class="badge text-bg-light border">41</div>
+                            <div class="badge text-bg-light border">42</div>
+                        </div>
+                        <h3 class="h6 mt-3">Colores disponibles</h3>
+                        <div class="d-flex-wrap gap-2">
+                            <span class="badge text-bg-light border">Blanco</span>
+                            <span class="badge text-bg-secondary">Gris</span>
+                            <span class="badge text-bg-dark">Negro</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light border">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="button" class="btn  btn-cta">Anadir al carrito</button>
+        </div>
+    </div>
+    <!-- MODAL 7 -->
+    <div class="modal fade" id="modalProducto7" tabindex="-1" aria-labelledby="tituloModal7" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloModal7">Mochila Gym 30L</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <img src="./imagenes.img/mochila.jpg" class="img-fluid rounded" alt="Mochila Gym 30L">
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <p> 30 litros, compartimento para zapatos
+                                y material resistente al agua</p>
+                            <p class="h4 fw-bold text-sz">$99.900</p>
+                            <h3 class="h6 mt-3">Tallas disponibles</h3>
+                            <div class="badge text-bg-light border">Talla unica</div>
+                        </div>
+                        <h3 class="h6 mt-3">Colores disponibles</h3>
+                        <div class="d-flex-wrap gap-2">
+                            <span class="badge text-bg-dark">Negro</span>
+                            <span class="badge text-bg-primary">Azul</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light border">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="button" class="btn  btn-cta">Anadir al carrito</button>
+        </div>
+    </div>
+    <!--  MODAL 8 -->
+    <div class="modal fade" id="modalProducto8" tabindex="-1" aria-labelledby="tituloModal8" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloModal1">Cuerda para saltar</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <img src="./imagenes.img/cuerda.webp" class="img-fluid rounded" alt="Cuerda para saltar">
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <p> Ajustable, con mangos
+                                antideslizantes y rodamientos.</p>
+                            <p class="h4 fw-bold text-sz">$24.900</p>
+                            <h3 class="h6 mt-3">Tallas disponibles</h3>
+                            <div class="badge text-bg-light border">Talla unica</div>
+                        </div>
+                        <h3 class="h6 mt-3">Colores disponibles</h3>
+                        <div class="d-flex-wrap gap-2">
+                            <span class="badge text-bg-dark">Negro</span>
+                            <span class="badge text-bg-warning">Amarillo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light border">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="button" class="btn  btn-cta">Anadir al carrito</button>
+        </div>
+    </div>
+    <!-- RF-13 PIE DE PAGINA -->
+    <footer class="bg-sz text-white-50 pt-5 pb-3">
+        <div class="conatiner">
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <h3 class="h6 text-white fw-bold">Empresa</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="#inicio" class="link-light text-decoration-none">Quienes somos</a></li>
+                        <li><a href="#contacto" class="link-light text-decoration-none">Contacto</a></li>
+                        <li>
+                            <a href="#contacto" class="link-light text-decoration-none">
+                                Trabaja con nosotros</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <h3 class="h6 text-white fw-bold">Ayuda</h3>
+                    <ul class="list-unstyled">
+                        <li>
+                            <a href="#faq" class="link-light text-decoration-none">
+                                Preguntas frecuentes
+                            </a>
+                        </li>
+                        <li><a href="#beneficios" class="link-light text-decoration-none">Envios</a></li>
+                        <li><a href="#beneficios" class="link-light text-decoration-none">Cambios</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <h3 class="h6 text-white fw-bold">Categorias</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="#categorias" class="link-light text-decoration-none">Calzado</a></li>
+                        <li><a href="#categorias" class="link-light text-decoration-none">Ropa</a></li>
+                        <li><a href="#categorias" class="link-light text-decoration-none">Accesorios</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <h3 class="h6 text-white fw-bold">Contacto</h3>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-telephone" aria-hidden="true"></i> Tel: +57 310 594 6894</li>
+                        <li><i class="bi bi-envelope" aria-hidden="true"></i> sportzone@gmail.com</li>
+                        <li><i class="bi bi-geo-alt" aria-hidden="true"> Calle 43 n 5n 63 Mza 14 Casa 11 Cartago Valle,
+                                Colombia</i></li>
+                    </ul>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="#" class="link-light text-decoration-none"><i class="bi bi-facebook"> SportZone en
+                                Facebook</i></a>
+                    </div>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="#" class="link-light text-decoration-none"><i class="bi bi-instagram"> SportZone en
+                                Instagram</i></a>
+                    </div>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="#" class="link-light text-decoration-none"><i class="bi bi-whatsapp"> SportZone en
+                                Whatsapp</i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secundary my-4">
+            <div class="text-center small">
+                <p class="mb-1">@ 2026 SportZone. Todos los derechos reservaods</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+    <!--  Script de validacion  -->
+    <script>
+        const formulario = document.getElementById('formInfo')
+        formulario.addEventListener('submit', function (evento) {
+            evento.preventDefault()   //evita recargar la pagina
+            if (formulario.checkValidity()) {
+                //formulario correcto: mostramos el mensaje de exito y limpiamos
+                formulario.classList.remove('was-validated')
+                formulario.reset()
+                document.getElementById('MensajeExito').classList.remove('d-none')
+            }
+            else {
+                //hay campos con errores: boostrap los marca .was-validated
+                document.getElementById('mensajeExito').classList.add('d-none')
+                formulario.classList.add('was-validated')
+            }
+        })
+    </script>
+</body>
+
+</html>
