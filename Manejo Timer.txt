@@ -1,0 +1,13 @@
+Manejo Timer
+
+'1. Crea el temporizador
+Dim Timer1 As Timer
+'2. Se configura
+Timer1.Initialize("Timer1", 100) ' 1000 = 1 segundo
+'3. Inicias o detienes
+Timer1.Enabled = False
+
+'funcion que realiza cada x tiempo
+Sub Timer1_Tick
+'aqui va el codigo
+EnSub

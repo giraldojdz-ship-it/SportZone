@@ -1,0 +1,38 @@
+Diseño Juego:
+
+Se debera seleccionar un juego basico y construir la interfaces graficas como por ejemplo:
+
+1.Pantalla de Bienvenida alusiva al Juego seleccionado
+2.Pantalla de Registro del Jugador (Registrarse)
+3.Pantalla de Inicio de Sesión (Login) del Jugador
+4.Pantalla de Niveles (Al menos 1 nivel)
+5.Pantalla de Interacción con el Juego (Jugador Jugando)
+6.Pantalla de Creditos y/o Acerca de (Credito Diseñador-Desarrollador)
+7.Pantalla de Medallero Jugadores (10 Puntajes mas altos)
+
+Nota: Para todas las pantallas de interfaz grafica se debe explicar su funcionamiento.
+
+MiniCurso de Blasamiq Mockup de EDTeam
+
+1. Minicurso de Balsamiq Mockups (1) - Los wireframes y la interfaz. Enlace: https://www.youtube.com/watch?v=4WqfxF1QjTM
+2. Minicurso de Balsamiq Mockups (2) - La libreria de elementos. Enlace: https://www.youtube.com/watch?v=mmjLcW68w24
+3. Minicurso de Balsamiq Mockups (3) - Assets y simbolos. Enlace: https://www.youtube.com/watch?v=oMMwi7F1YoM
+4. Minicurso de Balsamiq Mockups (4, final) - Presentar el proyecto. Enlace: https://www.youtube.com/watch?v=ek3dtaN9iyI
+
+Requerimientos Juego:
+  
+1. El juego es contra el PC (Jugador Vs PC)
+2. Se debe registrar los datos del Jugador
+3. Se debe hacer inicio de sesión al iniciar el juego
+4. Al momento de jugar se deben tener previamente cargados los datos del jugador
+5. El juego debe tener un control de fin de juego (Game Over)
+6. El juego debe informar cuando el jugador gana y/o llega al final del juego (End Game)
+7. Los datos concernientes al juego deberan quedar registrados en Base de Datos SQLite
+Control de Jugadores (IDJugador,Nombre,Alias,Contraseña)
+Control Juego (IDJugador-Puntuación(Monedas-Gemas-Creditos-Puntos)-Nivel
+8. Listado de puntaciones mas altas
+
+
+
+
+
